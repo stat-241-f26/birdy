@@ -11,4 +11,5 @@ birds <- utils::read.csv("data-raw/bird.csv") |>
     Time = StartTime,
     ID = ObservationID
   ) |>
-  dplyr::select(-EventYear)
+  dplyr::select(-EventYear) |>
+  tidyr::drop_na()
