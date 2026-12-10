@@ -1,0 +1,62 @@
+---
+title: "birdr"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{birds}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+
+## Overview
+
+`birdr` is an R package that allows users to explore 2025 data collected on birds who live in a forested area. This package is meant to provide R users with a new data set to use for modeling, as well as provide insights into the avian world that surrounds us.  
+
+## Installation 
+
+`birdr` can be installed from CRAN:
+```{r eval = FALSE}
+#install.packages("birdr")
+```
+
+## Examples
+
+`birdr` has three functions built into the package. `bird_count()` allows users to see the distribution of the different birds included in the data set. `bird_weather()` creates a customizable graph that reveals the weather conditions that favor higher bird activity, and `map_birds()` plots out the geographical position of the observed birds according to recorded coordinates. 
+
+### Example 1: Counting data set birds with `bird_count()`
+
+If a user was curious as to which birds might be included in this R package, they can quickly compare the numbers of tracked birds using the function `bird_count()`.
+
+```{r}
+#library(birdr) #loads the R package
+
+#bird_count() #creates the base graph used to observe bird counts in the observed forest. 
+```
+
+
+### Example 2: Observing weather conditions using `bird_weather()`
+
+Users of our R package can also learn about the type of sky conditions that lead to more bird activity and observations with the help of the function `bird_weather()`. This function will render a graph to communicate the data
+
+```{r}
+#library(birdr) #loads the R package
+
+#bird_weather() #creates the base graph used to observe sky conditions correlated with higher bird sightings. 
+```
+
+
+### Example 3: Exploring the distribution of birds in the forest with `map_birds()`
+
+Lastly, a user can also explore the spatial distribution of the birds observed in the data set by using `map_birds()`. This will create a graph using the observed longitude and latitude to plot points representing bird observations.
+
+```{r}
+#library(birdr) #loads the R package
+
+#map_birds() #creates the base graph used to explore the distribution of birds across the forest. 
+```
