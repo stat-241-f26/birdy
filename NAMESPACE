@@ -2,4 +2,5 @@
 
 export(bird_count)
 export(bird_weather)
+export(get_birds_sf)
 export(map_birds)
