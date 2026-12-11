@@ -13,3 +13,4 @@ birds <- utils::read.csv("data-raw/bird.csv") |>
   ) |>
   dplyr::select(-EventYear) |>
   tidyr::drop_na()
+usethis::use_data(birds, overwrite = TRUE)
