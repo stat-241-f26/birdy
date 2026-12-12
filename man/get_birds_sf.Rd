@@ -7,7 +7,7 @@
 get_birds_sf(crs = "EPSG:26985")
 }
 \arguments{
-\item{crs}{The coordinate reference system assigned to data; map projection.}
+\item{crs}{the coordinate reference system assigned to data; map projection.}
 }
 \value{
 'birds' dataframe as sf object (replaces Latitude, Longitude columns with geometry column).
@@ -20,7 +20,7 @@ Turn 'birds' into an sf object
 default_birds_sf <- get_birds_sf()
 head(birds_sf)
 
-# pick a different projection (Mercator)
+# different projection (Mercator)
 birds_sf_proj <- get_birds_sf(crs = "EPSG:3857")
 head(birds_sf_proj)
 }
