@@ -8,7 +8,7 @@
 #' @examples
 #' # default behavior
 #' default_birds_sf <- get_birds_sf()
-#' head(birds_sf)
+#' head(default_birds_sf)
 #' 
 #' # different projection (Mercator)
 #' birds_sf_proj <- get_birds_sf(crs = "EPSG:3857")
