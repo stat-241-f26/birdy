@@ -1,6 +1,6 @@
-#' Plot a boxplot of the average temperature in which birds are observed.
+#' Plot a bar graph of the most common temperatures in which birds are observed.
 #'
-#' @returns A ggplot boxplot.
+#' @returns A ggplot graph.
 #' @export
 #'
 #' @examples
@@ -9,6 +9,8 @@
 bird_weather <- function() {
   ggplot2::ggplot(data = birds, 
                 mapping = ggplot2::aes(x = Temp)) +
-    ggplot2::geom_boxplot()
-  #  ggplot2::theme(axis.title = element_text("Most common temperatures for bird sightings"))
+    ggplot2::geom_bar() +
+    ggplot2::labs(x = "Temperature Recorded in Degrees Celcius",
+                  y = "Number of Birds Sighted")
 }
+

@@ -67,3 +67,4 @@ bird_count <- function(ymin = 9, ymax = 1500, direction = 1) {
   }
 
 }
+

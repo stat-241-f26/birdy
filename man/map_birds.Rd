@@ -4,12 +4,15 @@
 \alias{map_birds}
 \title{Map out the birds' locations}
 \usage{
-map_birds(alpha = 1)
+map_birds(alpha = 1, point_shape = 20)
 }
 \arguments{
 \item{alpha}{A numeric value between 0 and 1, inclusive. Alpha of 0
 corresponds to fully transparent points, alpha of 1 corresponds to fully
 opaque points.}
+
+\item{point_shape}{A numeric value between 0 and 25, inclusive. Different values
+change the shape of the points displayed on the graph.}
 }
 \value{
 A ggplot2 graph.
@@ -21,7 +24,7 @@ Map out the birds' locations
 # default behavior
 map_birds()
 
-# pick a different point transparency
-map_birds(alpha = 0.75)
+# pick a different point transparency and shape
+map_birds(alpha = 0.75, point_shape = 23)
 "birds"
 }
