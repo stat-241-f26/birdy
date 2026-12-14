@@ -19,7 +19,7 @@
 #' "birds"
 map_birds <- function(alpha = 1, point_shape = 20) {
   
-  if(point_shape > 25) {
+  if(point_shape > 25 | point_shape < 0 ) {
     stop(
       "The point_shape parameter only accepts values between 0 - 25.")
   }
