@@ -6,6 +6,7 @@
 #' @examples
 #' # default
 #' bird_weather()
+#' "birds"
 bird_weather <- function() {
   ggplot2::ggplot(data = birds, 
                 mapping = ggplot2::aes(x = Temp)) +

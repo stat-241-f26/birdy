@@ -16,7 +16,7 @@
 #' 
 #' # adjust direction
 #' bird_count(direction = -1)
-#' 
+#' "birds"
 bird_count <- function(ymin = 9, ymax = 1500, direction = 1) {
 
   # error for ymin

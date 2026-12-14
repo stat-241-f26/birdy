@@ -2,17 +2,18 @@
 % Please edit documentation in R/bird_weather.R
 \name{bird_weather}
 \alias{bird_weather}
-\title{Plot a boxplot of the average temperature in which birds are observed.}
+\title{Plot a bar graph of the most common temperatures in which birds are observed.}
 \usage{
 bird_weather()
 }
 \value{
-A ggplot boxplot.
+A ggplot graph.
 }
 \description{
-Plot a boxplot of the average temperature in which birds are observed.
+Plot a bar graph of the most common temperatures in which birds are observed.
 }
 \examples{
 # default
 bird_weather()
+"birds"
 }
