@@ -1,12 +1,12 @@
 #' Plot a bar graph of the most common temperatures in which birds are observed.
 #'
-#' @returns A ggplot graph.
+#' @returns A ggplot2 bar graph.
 #' @export
 #'
 #' @examples
 #' # default
-#' bird_weather()
-bird_weather <- function() {
+#' weather_birds()
+weather_birds <- function() {
   ggplot2::ggplot(data = birds, 
                 mapping = ggplot2::aes(x = Temp)) +
     ggplot2::geom_bar() +

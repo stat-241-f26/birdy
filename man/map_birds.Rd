@@ -15,7 +15,7 @@ opaque points.}
 change the shape of the points displayed on the graph.}
 }
 \value{
-A ggplot2 graph.
+A ggplot2 scatterplot graph.
 }
 \description{
 Map out the birds' locations
@@ -26,5 +26,4 @@ map_birds()
 
 # pick a different point transparency and shape
 map_birds(alpha = 0.75, point_shape = 23)
-"birds"
 }

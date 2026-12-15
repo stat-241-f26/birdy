@@ -4,19 +4,19 @@
 #' @param ymax filters data to include types of bird spotted less than this many times
 #' @param direction determines plot direction: -1 for horizontal bars and 1 for vertical
 #'
-#' @returns A ggplot graph.
+#' @returns A ggplot2 bar graph.
 #' @export
 #'
 #' @examples
 #' # default 
-#' bird_count()
+#' count_birds()
 #' 
 #' # adjust ymin and ymax
-#' bird_count(ymin = 100, ymax = 200)
+#' count_birds(ymin = 100, ymax = 200)
 #' 
 #' # adjust direction
-#' bird_count(direction = -1)
-bird_count <- function(ymin = 9, ymax = 1500, direction = 1) {
+#' count_birds(direction = -1)
+count_birds <- function(ymin = 9, ymax = 1500, direction = 1) {
 
   # error for ymin
   if(!is.numeric(ymin)) {

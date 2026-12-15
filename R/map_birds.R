@@ -7,7 +7,7 @@
 #' @param point_shape A numeric value between 0 and 25, inclusive. Different values
 #' change the shape of the points displayed on the graph.
 #'
-#' @returns A ggplot2 graph.
+#' @returns A ggplot2 scatterplot graph.
 #' @export
 #'
 #' @examples
@@ -25,7 +25,7 @@ map_birds <- function(alpha = 1, point_shape = 20) {
 
   if(!is.numeric(alpha)) {
     stop("The alpha parameter only takes numeric objects.\n",
-      "You provided an object of class: ", class(point_shape))
+      "You provided an object of class: ", class(alpha))
   }
 
   if(alpha < 0) {
@@ -42,7 +42,7 @@ map_birds <- function(alpha = 1, point_shape = 20) {
   
   if(point_shape > 25 | point_shape < 0 ) {
     stop(
-      "The point_shape parameter only accepts values between 0 - 25.")
+      "The point_shape parameter only accepts integer values between 0 - 25.")
   }
   
   ggplot2::ggplot(data = birds,
