@@ -82,3 +82,31 @@ The `get_birds_sf()` function automatically sets the crs to EPSG:26985, however 
 ```
 
 Users can now create sf maps with the `birdy` data-set!
+
+### Example 4: Try data wrangling using birdy
+
+```{r}
+library(birdy)
+library(dplyr)
+data <- birds
+```
+
+We can use the built-in functions to conduct exploratory analysis.
+
+```{r}
+bird_count()
+```
+```{r}
+bird_weather()
+```
+
+Each row in the dataset represents one individual observation.
+
+```{r}
+tib <- data %>%
+  group_by(Date, Temp) %>%
+  summarise(count = sum(BirdCount))
+tib
+```
+
+Each row corresponds to one unique date-temperature pair and contains the total number of bird observations recorded under that temperature on that day.
