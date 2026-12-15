@@ -13,7 +13,7 @@ get_birds_sf(crs = "EPSG:26985")
 'birds' dataframe as sf object (replaces Latitude, Longitude columns with geometry column).
 }
 \description{
-Turn 'birds' into an sf object
+Function that turns \code{birds} dataset into an \code{sf} object using the \code{sf} package and coordinate reference system.
 }
 \examples{
 # default behavior

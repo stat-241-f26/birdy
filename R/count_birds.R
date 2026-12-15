@@ -1,5 +1,7 @@
 #' Graph the bird counts by their Common Name.
 #' 
+#' This function produces a graph that counts observations by the `CommonName` variable.
+#' 
 #' @param ymin filters data to include types of bird spotted greater than this many times
 #' @param ymax filters data to include types of bird spotted less than this many times
 #' @param direction determines plot direction: -1 for horizontal bars and 1 for vertical

@@ -1,4 +1,6 @@
 #' Turn 'birds' into an sf object
+#' 
+#' Function that turns `birds` dataset into an `sf` object using the `sf` package and coordinate reference system.
 #'
 #' @param crs the coordinate reference system assigned to data; map projection.
 #'

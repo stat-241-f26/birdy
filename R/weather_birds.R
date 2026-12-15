@@ -1,4 +1,6 @@
-#' Plot a bar graph of the most common temperatures in which birds are observed.
+#' Plot the most common temperatures in which birds are observed.
+#' 
+#' Creates a bar graph of the most common temperatures at the time of observation.
 #'
 #' @returns A ggplot2 bar graph.
 #' @export

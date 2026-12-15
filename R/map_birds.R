@@ -1,4 +1,6 @@
 #' Map out the birds' locations
+#' 
+#' Maps the locations of the bird observations by latitude and longitude.
 #'
 #' @param alpha A numeric value between 0 and 1, inclusive. Alpha of 0
 #' corresponds to fully transparent points, alpha of 1 corresponds to fully 

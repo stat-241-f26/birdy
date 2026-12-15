@@ -18,7 +18,7 @@ change the shape of the points displayed on the graph.}
 A ggplot2 scatterplot graph.
 }
 \description{
-Map out the birds' locations
+Maps the locations of the bird observations by latitude and longitude.
 }
 \examples{
 # default behavior

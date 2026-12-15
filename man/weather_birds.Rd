@@ -2,7 +2,7 @@
 % Please edit documentation in R/weather_birds.R
 \name{weather_birds}
 \alias{weather_birds}
-\title{Plot a bar graph of the most common temperatures in which birds are observed.}
+\title{Plot the most common temperatures in which birds are observed.}
 \usage{
 weather_birds()
 }
@@ -10,7 +10,7 @@ weather_birds()
 A ggplot2 bar graph.
 }
 \description{
-Plot a bar graph of the most common temperatures in which birds are observed.
+Creates a bar graph of the most common temperatures at the time of observation.
 }
 \examples{
 # default
