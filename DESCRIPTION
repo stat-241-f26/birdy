@@ -1,10 +1,10 @@
-Package: pkgDemo
+Package: birdy
 Title: Explore the different birds living in a forest
 Version: 0.0.0.9000
 Authors@R: c(
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre")),
+    person("Fuxing", "Lu", , "first.last@example.com", role = c("aut", "cre")),
     person("John", "Obermark", , "jamesobermark21@gmail.com", role = "aut"),
-    person("First", "Last", , "first.last@example.com", role = "aut"))
+    person("Hannah", "Roseth", , "hannahrroseth@gmail.com", role = "aut"))
 Description: This package explores data collected by the United States National 
     Park Servivce on birds living in a forested part of the National Capital 
     Region. The birdy package provides some built-in functions to help users 

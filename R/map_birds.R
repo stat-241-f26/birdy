@@ -18,6 +18,28 @@
 #' map_birds(alpha = 0.75, point_shape = 23)
 #' "birds"
 map_birds <- function(alpha = 1, point_shape = 20) {
+
+  if(!is.numeric(point_shape)) {
+    stop("The point_shape parameter only takes numeric objects.\n",
+      "You provided an object of class: ", class(point_shape))
+  }
+
+  if(!is.numeric(alpha)) {
+    stop("The alpha parameter only takes numeric objects.\n",
+      "You provided an object of class: ", class(point_shape))
+  }
+
+  if(alpha < 0) {
+    stop(
+      "The alpha parameter only accepts values between 0 and 1, inclusive.\n",
+      "You provided a value of: ", alpha)
+  }
+
+  if(alpha > 1) {
+    stop(
+      "The alpha parameter only accepts values between 0 and 1, inclusive.\n",
+      "You provided a value of: ", alpha)
+  }
   
   if(point_shape > 25 | point_shape < 0 ) {
     stop(

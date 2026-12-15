@@ -62,8 +62,7 @@ bird_count <- function(ymin = 9, ymax = 1500, direction = 1) {
                                          fill = CommonName)) +
     ggplot2::geom_col() +
     ggplot2::theme(axis.title.x = ggplot2::element_blank()) +
-    ggplot2::theme(legend.position = "none") +
-    ggplot2::theme(axis.text.x = ggplot2::element_text(angle = 60, hjust = 1, size = 4))
+    ggplot2::theme(legend.position = "none")
   }
 
 }

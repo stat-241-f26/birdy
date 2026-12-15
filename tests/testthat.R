@@ -7,6 +7,6 @@
 # * https://testthat.r-lib.org/articles/special-files.html
 
 library(testthat)
-library(pkgDemo)
+library(birdy)
 
-test_check("pkgDemo")
+test_check("birdy")
