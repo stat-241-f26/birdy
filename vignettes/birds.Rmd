@@ -22,7 +22,7 @@ knitr::opts_chunk$set(
 
 `birdy` can be installed from CRAN:
 ```{r eval = FALSE}
-#install.packages("birdy")
+install.packages("birdy")
 ```
 
 ## Examples
@@ -34,9 +34,9 @@ knitr::opts_chunk$set(
 If a user was curious as to which birds might be included in this R package, they can quickly compare the numbers of tracked birds using the function `bird_count()`.
 
 ```{r}
-#library(birdy) #loads the R package
+library(birdy) #loads the R package
 
-#bird_count() #creates the base graph used to observe bird counts in the observed forest. 
+bird_count() #creates the base graph used to observe bird counts in the observed forest. 
 ```
 
 
