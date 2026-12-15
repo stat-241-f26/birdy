@@ -28,5 +28,4 @@ bird_count(ymin = 100, ymax = 200)
 
 # adjust direction
 bird_count(direction = -1)
-"birds"
 }

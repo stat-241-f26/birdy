@@ -16,7 +16,6 @@
 #' 
 #' # pick a different point transparency and shape
 #' map_birds(alpha = 0.75, point_shape = 23)
-#' "birds"
 map_birds <- function(alpha = 1, point_shape = 20) {
 
   if(!is.numeric(point_shape)) {
