@@ -5,6 +5,7 @@
 
 <!-- badges: start -->
 
+<img src="birdy_hexsticker.png" align="right" height="139" alt="" />
 <!-- badges: end -->
 
 The goal of birdy is to provide R users with a large dataset for
