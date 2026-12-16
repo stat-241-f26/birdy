@@ -26,9 +26,7 @@ The goal of birdy is to provide R users with a large dataset for modeling, while
 You can install the development version of birdy from [GitHub](https://github.com/) with:
 
 ```{r}
-install.packages("devtools")
-library(devtools)
-devtools::install_github()
+# devtools::install_github()
 ```
 
 ## About the data 
@@ -36,6 +34,7 @@ devtools::install_github()
 The data we use in this R package was collected by the U.S. National Parks Service on birds in the National Capital Region. There is one main dataset in the package called `birds` which can be accessed by running 
 
 ```{r}
+library(birdy)
 head(birds)
 ```
 
